@@ -1,0 +1,116 @@
+🟢 Beginner Level
+
+1. What is the Canvas API?
+
+2. Why did you use Canvas instead of normal HTML elements?
+
+3. What is the difference between Canvas and SVG?
+
+4. Why did you use requestAnimationFrame() instead of setInterval()?
+
+5. What is the difference between requestAnimationFrame() and setTimeout()?
+
+6. What is DOM Manipulation?
+
+7. Why did you use createElement() and appendChild()?
+
+8. What is the difference between innerHTML and textContent?
+
+9. What is classList.add() and classList.remove()?
+
+10. What are Event Listeners and why are they used?
+
+11. Why did you use async and await?
+
+12. What is a Promise in JavaScript?
+
+13. Why is devicePixelRatio important for Canvas?
+
+14. Why is the Canvas resized on every screen size?
+
+15. What is Responsive Canvas?
+
+
+---
+
+🟡 Intermediate Level
+
+16. Why did you use multiple Canvas layers?
+
+17. Why did you separate the Glow Canvas from the Main Canvas?
+
+18. What is a Particle System?
+
+19. What information does each particle store?
+
+20. What is Interpolation?
+
+21. What is an Easing Function?
+
+22. Why did you use easeOutCubic()?
+
+23. How does the Matrix Rain animation work?
+
+24. What is createRadialGradient() used for?
+
+25. Why did you use Blur Filters?
+
+26. Why use globalCompositeOperation?
+
+27. Why use transform instead of changing left and top?
+
+28. How does the Animation Loop work?
+
+29. Why does every particle move independently?
+
+30. Why is requestAnimationFrame() synchronized with the display refresh rate?
+
+
+---
+
+🔴 Advanced Level
+
+31. Explain the complete rendering pipeline of your project.
+
+32. How is the heart generated mathematically?
+
+33. What is a Parametric Equation?
+
+34. Why is the heart equation better than using a PNG image?
+
+35. How do particles know their target position?
+
+36. How do you animate 1800 particles smoothly?
+
+37. How would you optimize this project for 100,000 particles?
+
+38. What causes Canvas performance bottlenecks?
+
+39. Why does Canvas consume more memory than SVG?
+
+40. What is Compositing in Canvas?
+
+41. Difference between CPU rendering and GPU rendering?
+
+42. How does the browser repaint a Canvas?
+
+43. What Browser APIs are used in this project?
+
+44. If you rebuilt this project today, would you still use Canvas or WebGL?
+
+45. How would you convert this project to Three.js or WebGL?
+
+
+---
+
+⭐ Bonus Interview Questions
+
+46. What are the advantages of Vanilla JavaScript over animation libraries?
+
+47. Why didn't you use GSAP or Anime.js?
+
+48. Which parts of this project are handled by CSS and which by JavaScript?
+
+49. What was the most challenging part of this project?
+
+50. If this animation becomes slow on low-end devices, how would you optimize ?
